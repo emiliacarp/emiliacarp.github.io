@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.skillecta.plusone",
+    "sha256_cert_fingerprints": ["72:37:62:A0:1E:BA:BF:BF:22:16:FB:3C:83:BF:9E:48:31:6D:70:35:C3:AC:92:49:83:6D:0B:F3:7F:B7:9E:72"]
+  }
+}]
